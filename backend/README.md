@@ -279,8 +279,9 @@ examples.
 
 ## 🏗 Deployment Notes
 
-* **Frontend (Vercel)** communicates with this backend via HTTPS.
-* For production, run behind **NGINX or Traefik** for SSL and load balancing.
+* **Frontend (Cloudflare Pages)** communicates with this backend via HTTPS (`NEXT_PUBLIC_KLIMA_API_URL`).
+* **Cloudflare Workers (Edge)**: Configured via `wrangler.jsonc` using Python Workers runtime (`python_workers`).
+* **Container / Homelab**: Run via Podman Quadlet or `Dockerfile.pipeline` / `compose.pipeline.yaml`.
 * Use environment variables for DB credentials and secrets.
 * Log output is JSON — suitable for centralized monitoring (Datadog, ELK, Grafana Loki).
 
