@@ -48,7 +48,7 @@ The current backend pass uses `integ/backend-mvp`. Full contract:
 ## How to work
 
 1. Read `README.md` and this file.
-2. Load relevant project skills under `.cursor/skills/` (mirrored in `.agents/skills/`).
+2. Load relevant project skills under `.agents/skills/` (also symlinked under `.cursor/skills/`).
 3. Prefer path-filtered CI: changing `backend/**` must keep Backend green; same for `mobile/**`, etc.
 4. Red → green: add or extend a failing test first, then implement.
 5. Keep comments sparse and high-level; preserve existing docstrings.
